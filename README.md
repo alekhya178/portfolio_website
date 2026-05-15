@@ -12,7 +12,7 @@ A modern, responsive, and animated personal portfolio website built to showcase 
 
 ## Live Site
 
-[Insert Live Deployment URL Here]
+https://portfolio-website-sepia-pi-94.vercel.app/
 
 ## Local Setup Instructions
 
